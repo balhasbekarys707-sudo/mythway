@@ -1,0 +1,224 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>MATHway — Dashboard</title>
+
+    <link rel="stylesheet" href="../css/profile.css">
+</head>
+
+<body>
+
+<div class="dashboard">
+
+    <!-- SIDEBAR -->
+
+    <aside class="sidebar">
+
+        <div class="brand">
+            <span>△</span>
+            MATH<span>WAY</span>
+        </div>
+
+        <div class="sidebar-user">
+            <div class="small-avatar" id="profileAvatar">B</div>
+
+            <div>
+                <strong id="sidebarUsername">Baka</strong>
+                <small id="sidebarTitle">Житель</small>
+            </div>
+        </div>
+
+        <nav class="sidebar-nav">
+
+            <a href="../index.html">▦ Главная</a>
+            <a href="about.html">◈ Обучение</a>
+            <a href="foundation.html">✦ Курсы</a>
+            <a href="#">♟ Community</a>
+            <a href="#" class="active">♛ Мой прогресс</a>
+            <a href="#">⚙ Настройки</a>
+
+        </nav>
+
+        <div class="sidebar-bottom">
+            <span>YOUR JOURNEY</span>
+            <p>Каждый шаг приближает тебя к цели.</p>
+        </div>
+
+    </aside>
+
+
+    <!-- MAIN CONTENT -->
+
+    <main class="main-content">
+
+        <header class="topbar">
+
+            <h2>♛ Gamification Hub</h2>
+
+            <a href="../index.html" class="top-home">
+                Главная ↗
+            </a>
+
+        </header>
+
+
+        <section class="welcome-section">
+
+            <div class="welcome-text">
+
+                <span class="eyebrow">WELCOME TO MATHWAY</span>
+
+                <h1>
+                    Привет, <span id="welcomeUsername">Baka</span>!
+                    <br>
+                    Ты на <span>уровне <span id="welcomeLevel">1</span></span>
+                </h1>
+
+                <p>
+                    Продолжай обучение, развивай свои навыки
+                    и открывай новые титулы.
+                </p>
+
+            </div>
+
+
+            <div class="xp-panel">
+
+                <div class="xp-heading">
+                    <strong>⚡ Следующий уровень</strong>
+                    <span id="xpProgressText">0 / 100 XP</span>
+                </div>
+
+                <div class="xp-track">
+                    <div class="xp-fill" id="xpProgressBar"></div>
+                </div>
+
+                <small id="xpRemaining">100 XP до следующего уровня</small>
+
+            </div>
+
+        </section>
+
+
+        <!-- STATISTICS -->
+
+        <section class="stats-grid">
+
+            <div class="stat-card">
+                <div class="stat-top">
+                    <span class="stat-icon blue">♜</span>
+                    <small>LEVEL</small>
+                </div>
+
+                <strong id="profileLevel">1</strong>
+                <p>Текущий уровень</p>
+            </div>
+
+
+            <div class="stat-card">
+                <div class="stat-top">
+                    <span class="stat-icon purple">✦</span>
+                    <small>TOTAL XP</small>
+                </div>
+
+                <strong id="profileXP">0</strong>
+                <p>Общий опыт</p>
+            </div>
+
+
+            <div class="stat-card">
+                <div class="stat-top">
+                    <span class="stat-icon cyan">♛</span>
+                    <small>RANK</small>
+                </div>
+
+                <strong id="profileRank">I</strong>
+                <p id="profileTitle">Житель</p>
+            </div>
+
+
+            <div class="stat-card">
+                <div class="stat-top">
+                    <span class="stat-icon orange">🔥</span>
+                    <small>STREAK</small>
+                </div>
+
+                <strong>—</strong>
+                <p>Скоро появится</p>
+            </div>
+
+        </section>
+
+
+        <!-- LOWER SECTION -->
+
+        <section class="dashboard-bottom">
+
+            <div class="leaderboard panel">
+
+                <div class="panel-heading">
+                    <h2>🏆 Таблица лидеров</h2>
+                    <span>COMING SOON</span>
+                </div>
+
+                <div class="leaderboard-placeholder">
+                    <div class="trophy">🏆</div>
+
+                    <h3>Твоё место в истории MATHway</h3>
+
+                    <p>
+                        Здесь появится рейтинг учеников,
+                        их достижения и набранные очки.
+                    </p>
+                </div>
+
+            </div>
+
+
+            <div class="right-panels">
+
+                <div class="title-panel panel">
+
+                    <span class="eyebrow">YOUR DESTINY</span>
+
+                    <div class="crown">♛</div>
+
+                    <h2>Путь титулов</h2>
+
+                    <p>
+                        От обычного жителя до великого мудреца.
+                    </p>
+
+                    <a href="#" class="panel-button">
+                        Скоро откроется →
+                    </a>
+
+                </div>
+
+
+                <div class="activity-panel panel">
+
+                    <h2>Последние события</h2>
+
+                    <p>История твоих достижений появится здесь.</p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+</div>
+
+<script src="../js/profile.js"></script>
+
+</body>
+</html>
+

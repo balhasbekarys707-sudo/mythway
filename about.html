@@ -1,0 +1,221 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MATHway — Путь знаний</title>
+    <link rel="stylesheet" href="../css/about.css">
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header class="header">
+        <a href="../index.html" class="logo">
+            <span class="logo-icon">△</span>
+            MATH<span>WAY</span>
+        </a>
+
+        <nav class="navigation">
+            <a href="../index.html">Главная</a>
+            <a href="about.html" class="active">Обучение</a>
+            <a href="foundation.html">Курсы</a>
+        </nav>
+
+        <div class="user-mini-profile">
+            <div class="user-avatar" id="userAvatar">B</div>
+            <div class="user-details">
+                <strong id="userName">Игрок</strong>
+                <span id="userTitle">Житель · Уровень 1</span>
+            </div>
+        </div>
+    </header>
+
+    <!-- MAIN -->
+    <main class="main-container">
+
+        <section class="page-heading">
+            <div>
+                <span class="eyebrow">YOUR LEARNING JOURNEY</span>
+                <h1>Путь <span>знаний</span></h1>
+                <p>
+                    Изучай математику, развивай навыки
+                    и открывай новые уровни знаний.
+                </p>
+            </div>
+
+            <div class="progress-overview">
+                <span>Твой прогресс</span>
+                <strong id="progressText">0%</strong>
+                <div class="progress-track">
+                    <div class="progress-fill" id="progressBar"></div>
+                </div>
+                <small id="topicsText">0 из 50 тем изучено</small>
+            </div>
+        </section>
+
+        <!-- LEARNING PATH -->
+        <section class="learning-section">
+
+            <div class="section-heading">
+                <div>
+                    <span class="eyebrow">THE KNOWLEDGE PATH</span>
+                    <h2>Этапы обучения</h2>
+                </div>
+                <span class="section-count">01 — 05</span>
+            </div>
+
+            <!-- STAGE 1 -->
+            <article class="stage-card unlocked">
+                <div class="stage-number">01</div>
+
+                <div class="stage-content">
+                    <div class="stage-top">
+                        <div>
+                            <span class="stage-status">ДОСТУПНО</span>
+                            <h3>Фундамент</h3>
+                            <p>Начни с главных математических понятий.</p>
+                        </div>
+                        <div class="stage-icon">✦</div>
+                    </div>
+
+                    <div class="topic-list">
+                        <a href="foundation.html" class="topic">
+                            <span>01</span>
+                            <strong>Числа</strong>
+                            <span class="topic-arrow">→</span>
+                        </a>
+
+                        <a href="foundation.html" class="topic">
+                            <span>02</span>
+                            <strong>Дроби</strong>
+                            <span class="topic-arrow">→</span>
+                        </a>
+
+                        <a href="foundation.html" class="topic">
+                            <span>03</span>
+                            <strong>Проценты</strong>
+                            <span class="topic-arrow">→</span>
+                        </a>
+
+                        <a href="foundation.html" class="topic">
+                            <span>04</span>
+                            <strong>Степени</strong>
+                            <span class="topic-arrow">→</span>
+                        </a>
+                    </div>
+
+                    <a href="foundation.html" class="stage-button">
+                        Начать обучение <span>→</span>
+                    </a>
+                </div>
+            </article>
+
+            <!-- STAGE 2 -->
+            <article class="stage-card unlocked">
+                <div class="stage-number">02</div>
+
+                <div class="stage-content">
+                    <div class="stage-top">
+                        <div>
+                            <span class="stage-status">ДОСТУПНО</span>
+                            <h3>Основы</h3>
+                            <p>Переходи к основным разделам математики.</p>
+                        </div>
+                        <div class="stage-icon">⌘</div>
+                    </div>
+
+                    <div class="topic-grid">
+                        <div class="topic-item">
+                            <span>Алгебра</span>
+                            <small>12 тем</small>
+                        </div>
+                        <div class="topic-item">
+                            <span>Геометрия</span>
+                            <small>14 тем</small>
+                        </div>
+                        <div class="topic-item">
+                            <span>Функции</span>
+                            <small>10 тем</small>
+                        </div>
+                    </div>
+                </div>
+            </article>
+
+            <!-- STAGE 3 -->
+            <article class="stage-card locked">
+                <div class="stage-number">03</div>
+
+                <div class="stage-content">
+                    <div class="stage-top">
+                        <div>
+                            <span class="stage-status locked-status">ЗАБЛОКИРОВАНО</span>
+                            <h3>Продвинутый уровень</h3>
+                            <p>Сложные задачи и новые математические методы.</p>
+                        </div>
+                        <div class="stage-icon">♜</div>
+                    </div>
+
+                    <div class="locked-message">
+                        <span>🔒</span>
+                        Заверши предыдущие этапы, чтобы открыть этот раздел.
+                    </div>
+                </div>
+            </article>
+
+            <!-- STAGE 4 -->
+            <article class="stage-card locked">
+                <div class="stage-number">04</div>
+
+                <div class="stage-content">
+                    <div class="stage-top">
+                        <div>
+                            <span class="stage-status locked-status">ЗАБЛОКИРОВАНО</span>
+                            <h3>Углублённая математика</h3>
+                            <p>Исследуй более сложные математические идеи.</p>
+                        </div>
+                        <div class="stage-icon">♛</div>
+                    </div>
+
+                    <div class="locked-message">
+                        <span>🔒</span>
+                        Этот этап станет доступен позже.
+                    </div>
+                </div>
+            </article>
+
+            <!-- STAGE 5 -->
+            <article class="stage-card locked">
+                <div class="stage-number">05</div>
+
+                <div class="stage-content">
+                    <div class="stage-top">
+                        <div>
+                            <span class="stage-status locked-status">ЗАБЛОКИРОВАНО</span>
+                            <h3>Подготовка к экзаменам</h3>
+                            <p>Подготовься к серьёзным экзаменам и испытаниям.</p>
+                        </div>
+                        <div class="stage-icon">🏆</div>
+                    </div>
+
+                    <div class="locked-message">
+                        <span>🔒</span>
+                        Сначала пройди предыдущие этапы.
+                    </div>
+                </div>
+            </article>
+
+        </section>
+
+        <footer class="footer">
+            <span>△ MATHWAY</span>
+            <p>Каждый шаг приближает тебя к знаниям.</p>
+        </footer>
+
+    </main>
+
+    <script src="../js/learning-user.js"></script>
+    <script src="../js/account.js"></script>
+    
+</body>
+</html>
