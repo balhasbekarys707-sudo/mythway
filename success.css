@@ -1,0 +1,138 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    font-family: Arial, sans-serif;
+    background:
+        radial-gradient(circle at 50% 35%, #102d55 0%, transparent 45%),
+        #050b1b;
+    color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 25px;
+}
+
+.success-container {
+    width: 100%;
+    max-width: 620px;
+    text-align: center;
+    padding: 55px 45px;
+    background: rgba(12, 27, 51, 0.9);
+    border: 1px solid rgba(67, 153, 255, 0.25);
+    border-radius: 22px;
+    box-shadow: 0 0 70px rgba(30, 115, 220, 0.12);
+}
+
+.success-icon {
+    width: 76px;
+    height: 76px;
+    margin: 0 auto 25px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background: rgba(52, 211, 153, 0.12);
+    border: 1px solid #34d399;
+    color: #34d399;
+    font-size: 38px;
+}
+
+.eyebrow {
+    color: #55aaff;
+    font-size: 11px;
+    letter-spacing: 4px;
+    font-weight: bold;
+}
+
+.success-container h1 {
+    margin-top: 15px;
+    font-size: 30px;
+    letter-spacing: 1px;
+}
+
+.success-description {
+    margin-top: 12px;
+    color: #91a5c2;
+    line-height: 1.6;
+}
+
+#successUsername {
+    margin: 30px 0;
+    font-size: 25px;
+    color: #69b5ff;
+}
+
+.profile-stats {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+    margin-bottom: 30px;
+}
+
+.stat {
+    padding: 18px;
+    background: #101f37;
+    border: 1px solid #203957;
+    border-radius: 12px;
+}
+
+.stat span {
+    display: block;
+    color: #8499b8;
+    font-size: 12px;
+    margin-bottom: 8px;
+}
+
+.stat strong {
+    font-size: 20px;
+    color: #fff;
+}
+
+.profile-buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.profile-buttons a {
+    padding: 16px;
+    border-radius: 10px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.2s;
+}
+
+.continue-button {
+    background: #2788ed;
+    color: white;
+}
+
+.continue-button:hover {
+    background: #409cff;
+    transform: translateY(-2px);
+}
+
+.back-button {
+    color: #a8bdd8;
+    border: 1px solid #29415f;
+}
+
+.back-button:hover {
+    background: #142640;
+}
+
+@media (max-width: 500px) {
+    .success-container {
+        padding: 35px 20px;
+    }
+
+    .success-container h1 {
+        font-size: 23px;
+    }
+}

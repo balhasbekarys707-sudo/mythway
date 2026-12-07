@@ -1,0 +1,531 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #061426;
+    color: #f5f7fa;
+}
+
+
+
+
+.header {
+    height: 68px;
+    width: 100%;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 0 48px;
+
+    background: rgba(5, 17, 33, 0.95);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 10;
+}
+
+
+
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    font-size: 24px;
+    font-weight: 700;
+}
+
+.logo span span {
+    color: #409cff;
+}
+
+.logo-icon {
+    color: #409cff;
+    font-size: 38px;
+    line-height: 1;
+}
+
+
+
+
+.nav {
+    display: flex;
+    gap: 38px;
+    margin-left: auto;
+    margin-right: 70px;
+}
+
+.nav a {
+    color: #8e9bad;
+    text-decoration: none;
+    font-size: 15px;
+
+    transition: 0.25s;
+}
+
+.nav a:hover,
+.nav a.active {
+    color: white;
+}
+
+.nav a.active {
+    position: relative;
+}
+
+.nav a.active::after {
+    content: "";
+
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: -25px;
+
+    height: 2px;
+    background: #3b9bff;
+}
+
+
+
+
+.header-right {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+}
+
+.search {
+    font-size: 30px;
+    color: white;
+    cursor: pointer;
+}
+
+.login-btn {
+    background: transparent;
+    border: 1px solid #526174;
+
+    color: white;
+
+    border-radius: 25px;
+
+    padding: 10px 25px;
+
+    font-size: 14px;
+
+    cursor: pointer;
+
+    transition: 0.25s;
+}
+
+.login-btn:hover {
+    border-color: #3b9bff;
+    background: rgba(59, 155, 255, 0.1);
+}
+
+
+
+
+.hero {
+    min-height: 100vh;
+
+    position: relative;
+
+    display: flex;
+    align-items: center;
+
+    background:
+        linear-gradient(
+            90deg,
+            rgba(6, 20, 38, 0.98) 0%,
+            rgba(6, 20, 38, 0.78) 42%,
+            rgba(6, 20, 38, 0.25) 100%
+        ),
+        url("../images/math-cover.jpg");
+
+    background-size: cover;
+    background-position: center;
+
+    padding: 100px 54px 130px;
+}
+
+
+
+
+.hero-content {
+    max-width: 650px;
+    margin-left: 0;
+}
+
+
+.small-text {
+    color: #a2afc0;
+
+    font-size: 15px;
+
+    line-height: 1.5;
+
+    letter-spacing: 2px;
+
+    margin-bottom: 22px;
+}
+
+
+h1 {
+    font-size: 76px;
+
+    line-height: 1;
+
+    font-weight: 700;
+
+    color: white;
+
+    margin-bottom: 22px;
+}
+
+h1::first-letter {
+    color: #3b9bff;
+}
+
+
+h2 {
+    font-size: 25px;
+
+    font-weight: 500;
+
+    margin-bottom: 18px;
+}
+
+
+.description {
+    color: #9eacbd;
+
+    font-size: 17px;
+
+    line-height: 1.6;
+
+    margin-bottom: 30px;
+}
+
+
+
+
+.buttons {
+    display: flex;
+    gap: 18px;
+}
+
+
+.primary-btn {
+
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    
+    display: inline-flex;
+    align-items: center;
+
+    text-decoration: none;
+
+    background: #258fff;
+
+    color: white;
+
+    padding: 17px 27px;
+
+    border-radius: 30px;
+
+    font-size: 15px;
+
+    cursor: pointer;
+
+    transition: 0.25s;
+}
+
+
+.primary-btn span {
+    margin-left: 20px;
+    font-size: 20px;
+}
+
+.primary-btn:hover {
+    background: #3b9bff;
+    transform: translateY(-2px);
+}
+
+
+.secondary-btn {
+    background: transparent;
+
+    border: 1px solid #718096;
+
+    color: white;
+
+    padding: 16px 28px;
+
+    border-radius: 30px;
+
+    font-size: 15px;
+
+    cursor: pointer;
+
+    transition: 0.25s;
+}
+
+.secondary-btn:hover {
+    border-color: white;
+    background: rgba(255,255,255,0.05);
+}
+
+
+
+
+.features {
+    position: absolute;
+
+    left: 54px;
+    bottom: 45px;
+
+    display: flex;
+}
+
+.feature {
+    min-width: 170px;
+
+    display: flex;
+    align-items: center;
+
+    gap: 15px;
+
+    padding: 0 30px;
+
+    border-right: 1px solid rgba(255,255,255,0.18);
+}
+
+.feature:first-child {
+    padding-left: 0;
+}
+
+.feature:last-child {
+    border-right: none;
+}
+
+
+.feature-icon {
+    font-size: 30px;
+    color: white;
+}
+
+
+.feature strong {
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.feature p {
+    color: #a0adbd;
+
+    font-size: 13px;
+
+    margin-top: 5px;
+}
+
+
+
+
+@media (max-width: 900px) {
+
+    .nav {
+        display: none;
+    }
+
+    .header {
+        padding: 0 25px;
+    }
+
+    .hero {
+        padding-left: 30px;
+    }
+
+    h1 {
+        font-size: 58px;
+    }
+
+    .features {
+        left: 30px;
+        transform: scale(0.9);
+        transform-origin: left bottom;
+    }
+}
+
+
+@media (max-width: 600px) {
+
+    .hero {
+        align-items: flex-start;
+        padding-top: 140px;
+    }
+
+    h1 {
+        font-size: 48px;
+    }
+
+    h2 {
+        font-size: 21px;
+    }
+
+    .description br {
+        display: none;
+    }
+
+    .buttons {
+        flex-direction: column;
+        width: 220px;
+    }
+
+    .features {
+        display: none;
+    }
+
+    .login-btn {
+        padding: 8px 16px;
+    }
+} 
+/* ============================= */
+/* ACCOUNT MENU */
+/* ============================= */
+
+.account-menu {
+    position: fixed;
+    top: 75px;
+    right: 30px;
+
+    width: 270px;
+
+    background: #0d1828;
+    border: 1px solid #30445d;
+    border-radius: 10px;
+
+    padding: 10px 0;
+
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.45);
+
+    z-index: 9999;
+
+    display: none;
+}
+
+.account-menu.show {
+    display: block;
+}
+
+/* Верхняя часть */
+
+.account-header {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    padding: 12px 16px;
+}
+
+.account-avatar {
+    width: 45px;
+    height: 45px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 50%;
+
+    background: #1677ff;
+    color: white;
+
+    font-size: 19px;
+    font-weight: bold;
+
+    box-shadow: 0 0 15px rgba(22, 119, 255, 0.4);
+}
+
+.account-info {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+}
+
+.account-info strong {
+    color: #ffffff;
+    font-size: 15px;
+}
+
+.account-info span {
+    color: #a5b2c2;
+    font-size: 13px;
+}
+
+.account-info small {
+    color: #1677ff;
+    font-size: 12px;
+}
+
+/* Разделитель */
+
+.account-divider {
+    height: 1px;
+    background: #24354b;
+    margin: 7px 0;
+}
+
+/* Пункты */
+
+.account-item {
+    display: block;
+
+    padding: 12px 17px;
+
+    color: #b8c4d4;
+    text-decoration: none;
+
+    font-size: 14px;
+
+    transition: 0.2s;
+}
+
+.account-item:hover {
+    background: #14243a;
+    color: #ffffff;
+}
+
+/* Выйти */
+
+.account-logout {
+    width: 100%;
+
+    padding: 12px 17px;
+
+    border: none;
+    background: transparent;
+
+    color: #b8c4d4;
+
+    text-align: left;
+
+    font-size: 14px;
+
+    cursor: pointer;
+
+    transition: 0.2s;
+}
+
+.account-logout:hover {
+    background: #14243a;
+    color: #ffffff;
+}
